@@ -16,14 +16,14 @@ We’re a small group of people building side projects for fun.
         <img src="https://avatars.githubusercontent.com/u/32592965?v=4&amp;s=160" width="88" height="88" alt="DPS0340 avatar" /><br />
         <strong>DPS0340</strong>
       </a>
-      <br /><sub>DevOps</sub>
+      <br /><sub>TL</sub>
     </td>
     <td align="center">
       <a href="https://github.com/mytrashcan">
         <img src="https://avatars.githubusercontent.com/u/46117865?v=4&amp;s=160" width="88" height="88" alt="mytrashcan avatar" /><br />
         <strong>mytrashcan</strong>
       </a>
-      <br /><sub>TL</sub>
+      <br /><sub>DevOps</sub>
     </td>
     <td align="center">
       <a href="https://github.com/parkmison">
@@ -37,7 +37,7 @@ We’re a small group of people building side projects for fun.
         <img src="https://avatars.githubusercontent.com/u/130340064?v=4&amp;s=160" width="88" height="88" alt="jadongcha avatar" /><br />
         <strong>jadongcha</strong>
       </a>
-      <br /><sub>Dev</sub>
+      <br /><sub>DEV</sub>
     </td>
   </tr>
 </table>
@@ -67,14 +67,14 @@ Our contributions across GitHub, beyond this team.<br />
 These cards show contributions and streaks, not a team-only commit count.
 
 <p>
-  <a href="https://github.com/DPS0340"><strong>DPS0340 · DevOps</strong></a><br />
+  <a href="https://github.com/DPS0340"><strong>DPS0340 · TL</strong></a><br />
   <a href="https://github.com/DPS0340">
     <img src="https://streak-stats.demolab.com/?user=DPS0340&amp;theme=github-dark-blue&amp;hide_border=true&amp;disable_animations=true" width="480" alt="DPS0340: total GitHub contributions, current streak, and longest streak" />
   </a>
 </p>
 
 <p>
-  <a href="https://github.com/mytrashcan"><strong>mytrashcan · TL</strong></a><br />
+  <a href="https://github.com/mytrashcan"><strong>mytrashcan · DevOps</strong></a><br />
   <a href="https://github.com/mytrashcan">
     <img src="https://streak-stats.demolab.com/?user=mytrashcan&amp;theme=github-dark-blue&amp;hide_border=true&amp;disable_animations=true" width="480" alt="mytrashcan: total GitHub contributions, current streak, and longest streak" />
   </a>
