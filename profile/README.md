@@ -37,7 +37,7 @@ We’re a small group of people building side projects for fun.
         <img src="https://avatars.githubusercontent.com/u/130340064?v=4&amp;s=160" width="88" height="88" alt="jadongcha avatar" /><br />
         <strong>jadongcha</strong>
       </a>
-      <br /><sub>DEV</sub>
+      <br /><sub>Dev</sub>
     </td>
   </tr>
 </table>
@@ -88,7 +88,7 @@ These cards show contributions and streaks, not a team-only commit count.
 </p>
 
 <p>
-  <a href="https://github.com/jadongcha"><strong>jadongcha · DEV</strong></a><br />
+  <a href="https://github.com/jadongcha"><strong>jadongcha · Dev</strong></a><br />
   <a href="https://github.com/jadongcha">
     <img src="https://streak-stats.demolab.com/?user=jadongcha&amp;theme=github-dark-blue&amp;hide_border=true&amp;disable_animations=true" width="480" alt="jadongcha: total GitHub contributions, current streak, and longest streak" />
   </a>
